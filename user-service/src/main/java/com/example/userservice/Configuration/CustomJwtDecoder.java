@@ -36,7 +36,7 @@ public class CustomJwtDecoder implements JwtDecoder{
         try {
             IntrospectRequest request = new IntrospectRequest();
             request.setToken(token);
-            var response = authenticationService.introspect(request);
+            var response = authenticationService.introspect(request,false);
             if (!response.isValid()) {
                 throw new JwtException("Invalid JWT token");
             }

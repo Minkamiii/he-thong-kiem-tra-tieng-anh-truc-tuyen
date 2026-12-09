@@ -10,7 +10,7 @@ export default function Sidebar() {
 
   const handleLogout = async () => {
     try {
-      await authApi.logout({ accessToken: localStorage.getItem("accessToken") || "" });
+      await authApi.logout({ token: localStorage.getItem("accessToken") || "" });
     } catch (error) {
       console.error("Logout failed:", error);
     }

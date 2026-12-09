@@ -21,10 +21,10 @@ def format_response_to_string(ai_response: GradingResponse) -> str:
             
             # Format: "Original" -> "Correction"
             output_parts.append(
-                f"> **Original:** \"...{mistake.original_text}...\""
+                f">\n**Original:** \"...{mistake.original_text}...\""
             )
             output_parts.append(
-                f"> **Suggestion:** \"...{mistake.correction}...\""
+                f">\n**Suggestion:** \"...{mistake.correction}...\""
             )
             
             output_parts.append(f"\n**Reason:** {mistake.explanation}")

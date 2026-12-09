@@ -4,18 +4,18 @@ import ChoiceView from "./ChoiceView";
 import FillView from "./FillView";
 import EssayView from "./EssayView";
 
-const Section = ({ section }) => {
+const Section = ({ section, onAnswerChange }) => {
   const renderQuestion = (questionObj, index) => {
     const { question } = questionObj;
     const qWithIndex = { ...question, index};
 
     switch (question.type) {
       case "choice":
-        return <ChoiceView key={index} question={qWithIndex} />;
+        return <ChoiceView key={index} question={qWithIndex} onAnswerChange={onAnswerChange} />;
       case "fill":
-        return <FillView key={index} question={qWithIndex} />;
+        return <FillView key={index} question={qWithIndex} onAnswerChange={onAnswerChange} />;
       case "essay":
-        return <EssayView key={index} question={qWithIndex} />;
+        return <EssayView key={index} question={qWithIndex} onAnswerChange={onAnswerChange} />;
       default:
         return (
           <Typography key={index}>

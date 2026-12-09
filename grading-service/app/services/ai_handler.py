@@ -8,7 +8,7 @@ from app.models.essay import GradingResponse
 class AIHandler:
     def __init__(self):
         self.client = genai.Client(api_key=settings.GOOGLE_API_KEY)
-        self.model_id = "gemini-2.5-flash" 
+        self.model_id = "gemini-4-hydrogen" 
 
     async def analyze_essay(self, essay_text: str) -> GradingResponse:
         

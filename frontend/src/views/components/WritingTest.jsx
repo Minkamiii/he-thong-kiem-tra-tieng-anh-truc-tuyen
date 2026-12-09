@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Box, Grid, Typography, Button, TextField } from '@mui/material';
 import Section from './Section';
 
-const WritingTest = ({ tasks, activeTask, questionsContainerRef}) => {
+const WritingTest = ({ tasks, activeTask, questionsContainerRef, onAnswerChange }) => {
 
     const currentTask = tasks && tasks[activeTask] ? tasks[activeTask] : null;
     const image = currentTask?.sections?.[0]?.questions?.[0]?.question?.image;
@@ -78,7 +78,7 @@ const WritingTest = ({ tasks, activeTask, questionsContainerRef}) => {
                 >
                     {currentTask?.sections && currentTask?.sections.length > 0
                         ? currentTask.sections.map((section, index) => (
-                            <Section key={index} section={section} />
+                            <Section key={index} section={section} onAnswerChange={onAnswerChange}/>
                         )): (
                         <Typography>No sections available for this task.</Typography>
                     )}

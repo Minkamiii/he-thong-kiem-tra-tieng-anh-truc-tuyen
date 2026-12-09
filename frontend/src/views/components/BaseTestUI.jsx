@@ -261,7 +261,7 @@ const BaseTestUI = ({ testId, tasks }) => {
     // Fetch data
     useEffect(() => {
         setLoading(true);
-        axios.get(`http://[::1]:8000/api/test/${testId}`)
+        axios.get(`${import.meta.env.VITE_BASE_TEST_SERVICE_LINK}/${testId}`)
             .then((response) => {
                 const testData = response.data;
                 dispatch(setTest({

@@ -68,7 +68,7 @@ const TestDetailView = ( {testId} ) => {
     useEffect(() => {
         // Fetch test details from API using testId
         setLoading(true);
-        axios.get(`http://[::1]:8000/api/test/${testId}`)
+        axios.get(`${import.meta.env.VITE_BASE_TEST_SERVICE_LINK}/${testId}`)
             .then((response) => {
                 dispatch(setTest({
                     _id: response.data._id,
