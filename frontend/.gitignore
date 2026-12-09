@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 .env
+.env.*
+!.env.example
+!.env.*.example
 
 # Editor directories and files
 .vscode/*
@@ -23,3 +26,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Vite and TypeScript caches
+.vite/
+*.tsbuildinfo

@@ -134,3 +134,30 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Java / Maven
+target/
+
+# Local environment files
+.env.*
+!.env.example
+!.env.*.example
+
+# Local database data
+/mysql_data_user/
+/mysql_data_submit/
+
+# Editor and operating-system files
+.idea/
+.DS_Store
+Thumbs.db

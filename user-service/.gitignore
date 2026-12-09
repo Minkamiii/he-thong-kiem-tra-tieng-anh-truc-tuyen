@@ -1,4 +1,8 @@
 HELP.md
+.env
+.env.*
+!.env.example
+!.env.*.example
 target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
@@ -31,3 +35,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Logs and JVM crash dumps
+*.log
+hs_err_pid*

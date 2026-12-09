@@ -1,12 +1,25 @@
 # Secrets
 .env
 .env.local
+.env.*
+!.env.example
+!.env.*.example
 
 # Python
 __pycache__/
 *.pyc
 venv/
+.venv/
+*.py[cod]
+*.egg-info/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated build output
+build/
+dist/
+target/
 
 # Docker
 .docker_data/
